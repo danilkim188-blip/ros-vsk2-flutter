@@ -72,13 +72,6 @@ class _CatPageState extends State<CatPage> {
                 child: const Text('GitHub проекта'),
               ),
             ),
-            Align(
-              alignment: Alignment.centerRight,
-              child: OutlinedButton(
-                onPressed: () => openLink('https://smolgu.ru/'),
-                child: const Text('СмолГУ'),
-              ),
-            ),
             Expanded(
               child: Padding(
                 padding: const EdgeInsets.only(bottom: 42),
