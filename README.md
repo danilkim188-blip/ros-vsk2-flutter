@@ -13,3 +13,5 @@ flutter run -d chrome
 
 Для Android используйте идентификатор устройства из вывода `flutter devices` вместо `chrome`.
 
+
+Файл dev_day_registration.dart содержит отдельный пользовательский виджет для FlutterFlow. Он не участвует в сборке приложения 1.7.

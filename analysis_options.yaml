@@ -1,0 +1,3 @@
+analyzer:
+  exclude:
+    - dev_day_registration.dart
